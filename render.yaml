@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: luxe-ecommerce
+    env: node
+    rootDir: backend
+    buildCommand: npm install && node seed.js
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        value: mongodb+srv://boisxon7_db_user:bois9966@backend.rkfs6t0.mongodb.net/?appName=Backend
+      - key: PORT
+        value: 10000
+    staticPublishPath: ../frontend
